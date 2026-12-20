@@ -1,2 +1,1 @@
-# EP-bot
-Automatic Triton EP tracking Discord bot Visibility: Pr
+# Triton EP Bot — starter version\n\nFiles: `main.py`, `requirements.txt`.\n\nInstall: `pip install -r requirements.txt`\nSet environment variable `DISCORD_TOKEN` to your bot token, then run `python main.py`.\n\nNever upload your bot token to GitHub. Invite with the `bot` and `applications.commands` OAuth2 scopes. `/addpoints` requires Manage Server permission; `/profile` and `/leaderboard` are available to members.\n\nThis starter stores data in local SQLite (`triton_ep.db`). Use persistent storage on your host or the database may be lost on redeploy. It supports manual `/addpoints` only; automatic log parsing, rank/squad assignment, and Excel sync are not included yet.\n
